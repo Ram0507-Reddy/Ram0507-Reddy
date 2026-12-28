@@ -1,55 +1,24 @@
 <img width="1009" height="276" alt="Screenshot 2026-01-03 004254" src="https://github.com/user-attachments/assets/bc42cafe-6df2-4861-871b-3c01a26d8bb1" />
- 👋Hi, I’m Shriram Reddy
-I’m a Computer Science student and Cybersecurity enthusiast who enjoys building clean, functional systems and documenting them clearly.
-My interests lie at the intersection of frontend engineering, system design, AI-assisted workflows, and secure arch
-itectures.
+ # Hi, I’m Shriram Reddy
 
- >_About Me::
-    B.Tech CSE (Cybersecurity) student
-    ,Also pursuing BS in Data Science & Applications from IIT Madras
-    ,Curious about how systems work — from UI to infrastructure
-    ,Strong believer that good documentation is as important as good code
+B.Tech CSE (Cybersecurity) student at Parul University and BS in Data Science & Applications student at IIT Madras. I build zero-bloat security tooling, browser-native recon extensions, and documented systems—focused on AppSec/CI-CD gates, VAPT workflows, and low-level engineering.
 
+- **Portfolio & Write-ups:** [techwithshriram.web.app](https://techwithshriram.web.app/)
+- **LinkedIn:** [linkedin.com/in/shriram-reddy](https://www.linkedin.com/in/shriram-reddy/)
 
-    >_What I’m Skilled At::
-      >_Core Web & Programming:
-        HTML, CSS,
-        JavaScript (basic),
-        C, C++ (basics),
-        
-    >_Frontend & Modern Stack:
-        React,
-        Node.js,
-        Vite,
-        Tailwind CSS,
-        next.js,
- 
-    >_AI & Productivity:
-        AI Prompt Engineering,
-        Using AI tools to accelerate development, ideation, and documentation,
-        
-    >_Writing & Communication:
-         Technical Documentation (project docs, READMEs, architecture notes),
-         High-quality presentations (PPT).
-        
-    >_Tools & Platforms::
-        VS Code
-        Figma (UI understanding & collaboration)
-        Google Cloud Console
-    
-    >_Comfortable working with developer tools & dashboards::
-    
-    >_What I’m Currently Focusing On::
-    Improving frontend architecture and UI consistency
-    Writing clearer, more structured technical documentation
-    Exploring AI-assisted development workflows
-    Learning how secure, scalable systems are designed in practice
-    
-    >_What I Enjoy Building
-    Clean and minimal frontend interfaces
-    Developer-focused tools and dashboards
-    Systems that are simple, secure, and well-documented
-    Projects where clarity and structure matter
+## Flagship Work
+- **Latch** — Zero-dependency Python stdlib ASPM policy engine & GitHub Actions security gate (AST reachability, SARIF, OpenVEX, CycloneDX diffs, SHA-384 evidence bundles, MCP).
+- **peel** — 4-file, zero-build Manifest V3 extension for passive stack/DOM/TLS/DNS inspection, `postMessage`/SRI/source-map audits, OSV + FIRST EPSS enrichment, and Playwright `Seed` exports.
+- **REDHEX** — Modular VAPT & red-team harness with scope controls, evidence integrity chains, and MITRE ATT&CK mapping.
+- **ZeroOS** — Pure `no_std` Rust UEFI `x86_64` bare-metal OS experiments (`zero-os.efi`).
 
+## Core Stack
+- **Security & Analysis:** AppSec/ASPM, Web & API VAPT, SARIF/OpenVEX/CycloneDX, Ghidra, Wireshark/TShark, Caido/Burp, ffuf
+- **Languages & Systems:** Python (stdlib, Pydantic, pytest), Rust (`no_std`), C/C++, TypeScript/JavaScript, PowerShell, Bash, SQLite
+- **Web & Delivery:** GitHub Actions, Docker, React/Next.js, Tailwind CSS, MCP, Playwright
 
-“Good software is not just built — it’s explained, structured, and maintained.”
+## Highlights
+- Responsible disclosures & CERT-In reporting on web/API flaws (sanitized write-ups on my site)
+- National/global CTF finishes (including Indian Army Terrier Cyber Quest 2026, SIH, and BYPASS CTF)
+
+> Good software isn’t just shipped—it’s reproducible, scoped, and documented.

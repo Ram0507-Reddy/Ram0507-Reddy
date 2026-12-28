@@ -1,4 +1,4 @@
-<img width="1009" height="276" alt="Screenshot 2026-01-03 004254" src="https://github.com/user-attachments/assets/bc42cafe-6df2-4861-871b-3c01a26d8bb1" />
+
  # Hi, I’m Shriram Reddy
 
 B.Tech CSE (Cybersecurity) student at Parul University and BS in Data Science & Applications student at IIT Madras. I build zero-bloat security tooling, browser-native recon extensions, and documented systems—focused on AppSec/CI-CD gates, VAPT workflows, and low-level engineering.
